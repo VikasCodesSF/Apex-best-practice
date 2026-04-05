@@ -15,7 +15,7 @@
 | 9 | Exception Handling | Try-catch all DML operations |
 | 10 | Meaningful Test Classes | Positive + Negative + Bulk scenarios |
 | 11 | `with sharing` | Always declare explicitly on every class |
-| 12 | Monitor `Limits` Class | Debug governor limit consumption during development |
+| 12 | Monitor `Limits` Class | Debug governor limit consumption during development | 
 
 ---
 
